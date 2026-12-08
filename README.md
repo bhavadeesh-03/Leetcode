@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/bhavadeesh-03/Leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0202-happy-number](https://github.com/bhavadeesh-03/Leetcode/tree/master/0202-happy-number) |
 | [0491-non-decreasing-subsequences](https://github.com/bhavadeesh-03/Leetcode/tree/master/0491-non-decreasing-subsequences) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/bhavadeesh-03/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1331-rank-transform-of-an-array](https://github.com/bhavadeesh-03/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1657-determine-if-two-strings-are-close](https://github.com/bhavadeesh-03/Leetcode/tree/master/1657-determine-if-two-strings-are-close) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/bhavadeesh-03/Leetcode/tree/master/2521-distinct-prime-factors-of-product-of-array) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/bhavadeesh-03/Leetcode/tree/master/0263-ugly-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/bhavadeesh-03/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/bhavadeesh-03/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/bhavadeesh-03/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/bhavadeesh-03/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1927-sum-game](https://github.com/bhavadeesh-03/Leetcode/tree/master/1927-sum-game) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/bhavadeesh-03/Leetcode/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
@@ -321,4 +323,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/bhavadeesh-03/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/bhavadeesh-03/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
