@@ -1,13 +1,12 @@
-            set<int> v;
-            for(auto i : mp) {
+                //cout << i.first << ' ' << i.second << '\n';
                 v.insert(i.second);
-            }
+            for(auto i : mp) {
+            set<int> v;
         if(req > 0) {
         int req = mp.size() - k;
         for(char i : s) mp[i]++;
-            for(auto i : v) {
-                if(req > 0) {
         map<char,int> mp;
         int ans = 0;
-                //cout << i.first << ' ' << i.second << '\n';
-                    ans += i;
+    int minDeletion(string s, int k) {
+public:
+class Solution {
