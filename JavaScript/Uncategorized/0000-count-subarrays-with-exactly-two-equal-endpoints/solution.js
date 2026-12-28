@@ -10,4 +10,3 @@ public:
                 c += i.second - 1;
             }
         return c;
-    }
