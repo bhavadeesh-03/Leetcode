@@ -1,7 +1,7 @@
 class Solution {
 public:
     int countSubarrays(vector<int>& a) {
-        long c = 0;
+        int c = 0;
         unordered_map<int,int> mp;
         for(int i : a) mp[i]++;
         for(auto i : mp) {
