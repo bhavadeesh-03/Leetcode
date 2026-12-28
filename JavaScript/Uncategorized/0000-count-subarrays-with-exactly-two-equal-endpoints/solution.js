@@ -2,11 +2,11 @@ class Solution {
 public:
     int countSubarrays(vector<int>& a) {
         long c = 0;
-        map<int,int> mp;
+        unordmap<int,int> mp;
         for(int i : a) mp[i]++;
         for(auto i : mp) {
             if(i.second >= 2) {
-        }
                 c += i.second - 1;
             }
+        }
         return c;
