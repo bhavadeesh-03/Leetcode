@@ -6,7 +6,7 @@
                 s += (c * (c + 1)) / 2;
             }
                 c = 1;
-        
     long long extremumRatioSum(vector<int>& a) {
 public:
 class Solution {
+        if(c > 0) {
