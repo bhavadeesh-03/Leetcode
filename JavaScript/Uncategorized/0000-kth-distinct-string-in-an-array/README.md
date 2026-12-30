@@ -12,10 +12,7 @@ Given an array of strings arr, and an integer k, return the kth distinct string 
 Note that the strings are considered in the order in which they appear in the array.
 
  
-
-Original
-C++
-Example 1:
+OriginalC++Example 1:
 
 Input: arr = ["d","b","c","b","c","a"], k = 2
 Output: "a"
@@ -43,18 +40,18 @@ The only distinct string is "b". Since there are fewer than 3 distinct strings, 
 
 
  
-
 Constraints:
 
-1 <= k <= arr.length <= 1000
-1 <= arr[i].length <= 5
-arr[i] consists of lowercase English letters.
+
+	1 <= k <= arr.length <= 1000
+	1 <= arr[i].length <= 5
+	arr[i] consists of lowercase English letters.
 
 ---
 
 ## 📊 Submission Details
 
-- **Submitted On:** 12/30/2026, 11:33:55 PM
+- **Submitted On:** 12/30/2026, 11:34:06 PM
 - **Language:** `Uncategorized`
 - **Runtime:** N/A 
 - **Memory:** N/A 
