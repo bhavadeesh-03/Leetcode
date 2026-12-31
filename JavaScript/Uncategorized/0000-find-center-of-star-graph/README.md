@@ -10,10 +10,7 @@ There is an undirected star graph consisting of n nodes labeled from 1 to n. A s
 You are given a 2D integer array edges where each edges[i] = [ui, vi] indicates that there is an edge between the nodes ui and vi. Return the center of the given star graph.
 
  
-
-Original
-C++
-Example 1:
+OriginalC++Example 1:
 
 Input: edges = [[1,2],[2,3],[4,2]]
 Output: 2
@@ -27,21 +24,21 @@ Output: 1
 
 
  
-
 Constraints:
 
-3 <= n <= 105
-edges.length == n - 1
-edges[i].length == 2
-1 <= ui, vi <= n
-ui != vi
-The given edges represent a valid star graph.
+
+	3 <= n <= 105
+	edges.length == n - 1
+	edges[i].length == 2
+	1 <= ui, vi <= n
+	ui != vi
+	The given edges represent a valid star graph.
 
 ---
 
 ## 📊 Submission Details
 
-- **Submitted On:** 12/31/2026, 2:08:18 PM
+- **Submitted On:** 12/31/2026, 2:08:31 PM
 - **Language:** `Uncategorized`
 - **Runtime:** N/A 
 - **Memory:** N/A 
