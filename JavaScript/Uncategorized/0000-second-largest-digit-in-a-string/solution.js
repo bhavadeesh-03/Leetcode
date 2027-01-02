@@ -6,8 +6,9 @@
             }
                 v.insert(i - '0');
             if(i >= '0' && i <= '9') {
-        for(char i : s) {
                 c++;
                 if(c == 1) {
                     return i;
                 }
+                //cout << i << ' ';
+            }
