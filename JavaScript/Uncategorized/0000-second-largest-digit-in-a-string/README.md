@@ -10,10 +10,7 @@ Given an alphanumeric string s, return the second largest numerical digit that a
 An alphanumeric string is a string consisting of lowercase English letters and digits.
 
  
-
-Original
-C++
-Example 1:
+OriginalC++Example 1:
 
 Input: s = "dfa12321afd"
 Output: 2
@@ -28,17 +25,17 @@ Explanation: The digits that appear in s are [1]. There is no second largest dig
 
 
  
-
 Constraints:
 
-1 <= s.length <= 500
-s consists of only lowercase English letters and digits.
+
+	1 <= s.length <= 500
+	s consists of only lowercase English letters and digits.
 
 ---
 
 ## 📊 Submission Details
 
-- **Submitted On:** 1/2/2027, 9:56:47 AM
+- **Submitted On:** 1/2/2027, 9:56:59 AM
 - **Language:** `Uncategorized`
 - **Runtime:** N/A 
 - **Memory:** N/A 
