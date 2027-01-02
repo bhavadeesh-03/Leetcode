@@ -1,14 +1,13 @@
-            for(auto i : v) {
             int c = 0;
-        //sort(v.begin(),v.end());
         if(v.size() >= 2) {
         }
             }
+                v.insert(i - '0');
+        for(char i : s) {
+            if(i >= '0' && i <= '9') {
+            for(auto& i : v) {
+    int secondHighest(string s) {
+        set<int, greater<int>> v;
+class Solution {
+public:
                 c++;
-                if(c == 2) {
-                    return i;
-                }
-            }
-        }
-        return -1;
-    }
