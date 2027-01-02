@@ -1,5 +1,5 @@
             for(auto i : v) {
-            int c = -1;
+            int c = 0;
         //sort(v.begin(),v.end());
         if(v.size() >= 2) {
         }
